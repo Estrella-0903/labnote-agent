@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="LabNote Agent 是面向高校科研团队的科研数据治理与实验复现 AI Agent，服务科研记录整理、实验复现、知识沉淀与合作共创。"
+    />
+    <title>LabNote Agent | 科研数据治理与实验复现 AI Agent</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#hero" aria-label="LabNote Agent 首页">
+        <span class="brand-mark"></span>
+        <span>LabNote Agent</span>
+      </a>
+      <nav class="top-nav" aria-label="页面导航">
+        <a href="#about">项目介绍</a>
+        <a href="#progress">项目进展</a>
+        <a href="#contact">合作交流</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero section" id="hero">
+        <div class="science-bg" aria-hidden="true">
+          <svg class="bg-dna" viewBox="0 0 240 320" role="img">
+            <path d="M62 22c112 58 112 218 0 276M178 22C66 80 66 240 178 298" />
+            <path d="M83 68h74M70 113h100M70 158h100M83 203h74M101 248h38" />
+          </svg>
+          <svg class="bg-chip" viewBox="0 0 260 260" role="img">
+            <rect x="68" y="68" width="124" height="124" rx="20" />
+            <rect x="96" y="96" width="68" height="68" rx="10" />
+            <path d="M16 86h52M16 130h52M16 174h52M192 86h52M192 130h52M192 174h52M86 16v52M130 16v52M174 16v52M86 192v52M130 192v52M174 192v52" />
+          </svg>
+          <svg class="bg-molecule" viewBox="0 0 300 220" role="img">
+            <circle cx="52" cy="112" r="18" />
+            <circle cx="146" cy="58" r="24" />
+            <circle cx="238" cy="108" r="20" />
+            <circle cx="166" cy="168" r="16" />
+            <path d="M68 103l58-34M168 70l52 28M227 123l-45 34M151 82l12 68" />
+          </svg>
+        </div>
+        <div class="hero-content">
+          <p class="eyebrow">AI Native Research Data Governance</p>
+          <h1>LabNote Agent</h1>
+          <p class="subtitle">面向高校科研团队的科研数据治理与实验复现 AI Agent</p>
+          <p class="slogan">让每一次实验，成为下一次成功的起点。</p>
+          <div class="hero-actions">
+            <a class="button primary" href="#about">了解项目</a>
+            <a class="button secondary" href="#contact">合作交流</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section intro-section" id="about">
+        <div class="section-heading">
+          <span class="section-kicker">Project Context</span>
+          <h2>项目背景与核心问题</h2>
+        </div>
+        <div class="content-card">
+          <p>
+            高校科研过程中，大量实验信息长期分散在 Word、Excel、纸质实验本、仪器截图、实验照片及即时通讯记录中。一次实验结束后，研究者往往仍需投入大量时间重新整理参数、步骤与结果；当项目进入复现或人员交接阶段，关键条件遗漏、历史记录难以检索、失败经验无法沉淀等问题又进一步放大。
+          </p>
+          <p>LabNote Agent 正是从这一真实科研场景出发，探索 AI 在科研数据治理与实验复现中的应用。</p>
+        </div>
+        <div class="keyword-grid" aria-label="核心问题关键词">
+          <article class="keyword-card">
+            <span class="line-icon folder-icon"></span>
+            <h3>记录分散</h3>
+          </article>
+          <article class="keyword-card">
+            <span class="line-icon repeat-icon"></span>
+            <h3>复现困难</h3>
+          </article>
+          <article class="keyword-card">
+            <span class="line-icon archive-icon"></span>
+            <h3>知识难沉淀</h3>
+          </article>
+        </div>
+      </section>
+
+      <section class="section solution-section">
+        <div class="section-heading">
+          <span class="section-kicker">Solution Logic</span>
+          <h2>LabNote Agent 如何解决问题</h2>
+        </div>
+        <div class="split-layout">
+          <div class="content-card">
+            <p>
+              项目面向高校课题组、科研训练团队及实验教学场景，通过多模态 AI 解析和多 Agent 协同工作流，对分散的实验材料进行统一接入与智能处理。
+            </p>
+            <p>
+              系统能够从文档、表格、图片、仪器截图及语音记录中识别实验信息，并围绕实验目的、样品、设备、参数、步骤、环境、结果与异常等科研字段完成结构化整理。
+            </p>
+            <p>
+              在此基础上，LabNote Agent 进一步对实验记录进行完整性校验，识别关键参数缺失与潜在风险，并根据历史实验信息自动生成复现 Checklist。
+            </p>
+            <p>
+              实验数据持续沉淀至团队知识库后，系统可通过 RAG 检索真实历史记录，为科研人员提供具有来源依据的实验问答与参数追溯支持。
+            </p>
+          </div>
+          <ol class="flow-list" aria-label="产品工作流程">
+            <li>
+              <span class="line-icon input-icon"></span>
+              <strong>多模态接入</strong>
+            </li>
+            <li>
+              <span class="line-icon ai-icon"></span>
+              <strong>AI 结构化治理</strong>
+            </li>
+            <li>
+              <span class="line-icon check-icon"></span>
+              <strong>完整性校验</strong>
+            </li>
+            <li>
+              <span class="line-icon checklist-icon"></span>
+              <strong>实验复现</strong>
+            </li>
+            <li>
+              <span class="line-icon knowledge-icon"></span>
+              <strong>知识沉淀</strong>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="section innovation-section">
+        <div class="section-heading">
+          <span class="section-kicker">Innovation Position</span>
+          <h2>产品创新位置</h2>
+        </div>
+        <div class="statement-card">
+          <h3>我们不是再做一个电子实验本。</h3>
+          <p>
+            与传统电子实验本侧重“记录和存储”不同，LabNote Agent 更关注实验数据在后续科研流程中的持续使用价值。
+          </p>
+          <p>
+            项目希望将一次性的实验记录转化为可治理、可追溯、可复现、可交接的科研数据资产，降低科研团队在资料整理、实验复现和知识传承中的重复成本。
+          </p>
+        </div>
+        <div class="compare-grid">
+          <article class="compare-card muted">
+            <h3>传统方式</h3>
+            <div class="step-row">
+              <span>记录</span>
+              <span>存储</span>
+              <span>文件沉积</span>
+            </div>
+          </article>
+          <article class="compare-card highlighted">
+            <h3>LabNote Agent</h3>
+            <div class="step-row">
+              <span>采集</span>
+              <span>治理</span>
+              <span>复现</span>
+              <span>追溯</span>
+              <span>知识沉淀</span>
+            </div>
+            <p>AI 原生科研数据治理与实验复现</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section validation-section">
+        <div class="section-heading">
+          <span class="section-kicker">User Validation</span>
+          <h2>真实用户验证</h2>
+        </div>
+        <div class="metric-grid">
+          <article class="metric-card">
+            <strong>52</strong>
+            <span>有效用户问卷</span>
+          </article>
+          <article class="metric-card">
+            <strong>73.08%</strong>
+            <span>存在实验记录分散问题</span>
+          </article>
+          <article class="metric-card">
+            <strong>92.31%</strong>
+            <span>认可 AI 辅助整理实验记录</span>
+          </article>
+          <article class="metric-card">
+            <strong>86.54%</strong>
+            <span>认为参数遗漏影响实验复现</span>
+          </article>
+        </div>
+        <div class="content-card">
+          <p>
+            目前，项目已完成 52 份有效用户问卷及多位科研用户深度访谈，调研覆盖生物、材料、计算机、电子信息、传感器等研究方向。
+          </p>
+          <p>
+            在真实用户反馈基础上，团队不断调整产品定位，并从最初的实验记录整理工具逐步形成科研数据治理与实验复现 AI Agent。
+          </p>
+        </div>
+        <div class="quote-panel">
+          <p class="quote-label">匿名用户访谈摘录</p>
+          <blockquote>“一个实验整理下来要40分钟。”</blockquote>
+          <blockquote>“找一个参数经常翻半天文件。”</blockquote>
+          <blockquote>“AI回答如果没有来源，我不敢完全相信。”</blockquote>
+        </div>
+      </section>
+
+      <section class="section progress-section" id="progress">
+        <div class="section-heading">
+          <span class="section-kicker">Current Progress</span>
+          <h2>当前项目进展</h2>
+        </div>
+        <div class="status-card">
+          <span>当前阶段</span>
+          <strong>MVP 验证阶段</strong>
+        </div>
+        <div class="content-card">
+          <p>
+            团队已完成核心产品 Demo 和主要功能流程设计，初步形成“多模态接入—AI结构化治理—完整性校验—实验复现—知识沉淀”的产品闭环。
+          </p>
+          <p>当前重点包括：</p>
+        </div>
+        <div class="roadmap-grid">
+          <article>丰富真实实验数据样本</article>
+          <article>优化科研实验 Schema</article>
+          <article>完善复现 Checklist</article>
+          <article>优化 RAG 来源追溯</article>
+          <article>推进高校科研团队场景试点</article>
+        </div>
+      </section>
+
+      <section class="section honor-section">
+        <div class="section-heading">
+          <span class="section-kicker">Recognition</span>
+          <h2>项目荣誉</h2>
+        </div>
+        <div class="honor-grid">
+          <article class="honor-card">
+            <span class="line-icon trophy-icon"></span>
+            <h3>首届 OPC 创新大赛木兰培育计划入选项目</h3>
+          </article>
+          <article class="honor-card">
+            <span class="line-icon badge-icon"></span>
+            <h3>“新锐木兰奖”获奖项目</h3>
+          </article>
+        </div>
+      </section>
+
+      <section class="section future-section">
+        <div class="section-heading">
+          <span class="section-kicker">Future Direction</span>
+          <h2>未来方向</h2>
+        </div>
+        <div class="content-card">
+          <p>
+            未来，团队将继续围绕高校科研团队、实验课程及课题组场景推进产品验证，完善学科实验 Schema、团队知识库与数据安全能力，并探索学院级部署及科研数据治理合作。
+          </p>
+        </div>
+        <div class="future-grid">
+          <article>高校科研团队</article>
+          <article>实验教学中心</article>
+          <article>学院级科研数据治理</article>
+          <article>企业研发团队</article>
+        </div>
+        <p class="closing-line">让科研经验不再随着一次实验结束或一名成员离开而消失。</p>
+      </section>
+
+      <section class="section contact-section" id="contact">
+        <div class="section-heading">
+          <span class="section-kicker">Co-creation</span>
+          <h2>合作与共创</h2>
+        </div>
+        <div class="contact-card">
+          <p>我们期待与高校课题组、实验教学中心、科研平台及 AI 技术合作伙伴开展场景试点与产品共创。</p>
+          <h3>合作方向</h3>
+          <ul>
+            <li>高校科研团队试点</li>
+            <li>课题组 / 实验室产品共创</li>
+            <li>实验课程与教学中心合作</li>
+            <li>AI 技术与科研数据治理合作</li>
+            <li>产业资源与商业化合作</li>
+          </ul>
+          <div class="contact-info">
+            <p><strong>LabNote Team</strong></p>
+            <p>西交利物浦大学</p>
+            <p>项目负责人：郑雨涵</p>
+            <p>邮箱：<a href="mailto:2795158625@qq.com">2795158625@qq.com</a></p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <strong>LabNote Agent</strong>
+      <span>让每一次实验，成为下一次成功的起点。</span>
+    </footer>
+
+    <script type="module" src="script.js"></script>
+  </body>
+</html>
