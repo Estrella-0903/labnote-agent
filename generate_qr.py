@@ -4,7 +4,7 @@ from urllib.parse import urlparse
 
 PUBLIC_URL = "https://YOUR-PUBLIC-LABNOTE-PROFILE-URL"
 
-PLACEHOLDER_URL = "https://YOUR-PUBLIC-LABNOTE-PROFILE-URL"
+PLACEHOLDER_URL = "https://estrella-0903.github.io/labnote-agent/"
 PNG_PATH = Path("assets/qr/labnote_project_qr.png")
 SVG_PATH = Path("assets/qr/labnote_project_qr.svg")
 MIN_PNG_SIZE = 2000
